@@ -1,0 +1,18 @@
+# Dependency directories
+node_modules/
+dist/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.sqlite3
+
+# Large generated files & binaries (optional - keep models if needed, ignore cache)
+.DS_Store
+*.log
+.env
+.venv/
+env/
+venv/
